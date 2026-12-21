@@ -6,7 +6,7 @@
              把取得的 endpoint 貼進來，例如 "https://formspree.io/f/abcdwxyz"。
              未設定（空字串）時送出會顯示「表單尚未啟用」提示，不會假裝送出成功。 */
 const DEMO_URL = "#";
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://formspree.io/f/mkjbqppg";
 
 (function () {
   "use strict";
