@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>速簽 FlowSign｜為 50～200 人企業打造的自建電子簽核</title>
+<meta name="description" content="速簽 FlowSign 是為 50～200 人企業打造的自建電子簽核系統：表單設計、流程設計、外部串接，資料留在公司內，30 人以下免費使用，買斷授權不綁月費。">
+<meta name="keywords" content="電子簽核,流程簽核,表單設計,自建系統,FlowSign,速簽">
+<meta property="og:type" content="website">
+<meta property="og:title" content="速簽 FlowSign｜自建電子簽核">
+<meta property="og:description" content="為 50～200 人企業打造的自建電子簽核，30 人以下免費，資料不出公司。">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2338bdf8'/%3E%3Cpath d='M18 44c10-2 8-20 18-22 6-1 10 3 10 8' stroke='white' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M14 50h36' stroke='%230284c7' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <a class="brand" href="#top" aria-label="FlowSign">
+    <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#38bdf8"/><path d="M18 44c10-2 8-20 18-22 6-1 10 3 10 8" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M14 50h36" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/></svg>
+    <span><strong data-i18n="brand">速簽 FlowSign</strong><small data-i18n="brandSub">自建電子簽核</small></span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" data-i18n-aria="menu">☰</button>
+  <nav class="main-nav" id="mainNav">
+    <a href="#core" data-i18n="navCore">核心功能</a>
+    <a href="#features" data-i18n="navFeatures">功能總覽</a>
+    <a href="#why" data-i18n="navWhy">為什麼自建</a>
+    <a href="#deploy" data-i18n="navDeploy">部署與授權</a>
+    <a href="#faq" data-i18n="navFaq">常見問題</a>
+    <a href="#contact" data-i18n="navContact">聯絡詢價</a>
+  </nav>
+  <div class="header-actions">
+    <label class="lang-wrap"><span class="sr-only" data-i18n="language">語言</span>
+      <select id="langSelect" aria-label="Language">
+        <option value="zh-Hant">繁體中文</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="en">English</option>
+        <option value="ja">日本語</option>
+      </select>
+    </label>
+    <a class="btn btn-primary btn-sm demo-link" href="#" data-i18n="demoBtn">Demo 試用</a>
+  </div>
+</header>
+
+<main>
+<!-- 1 Hero -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <p class="eyebrow" data-i18n="heroEyebrow">電子簽核 · 自行部署 · 買斷授權</p>
+      <h1 data-i18n="heroTitle">為 50～200 人企業打造的自建電子簽核</h1>
+      <p class="lead" data-i18n="heroLead">表單自己設計、流程自己排、外部系統直接串。資料留在公司內部，不必為了簽核把文件送上別人的雲端。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary demo-link" href="#" data-i18n="demoBtn2">Demo 試用（即將推出）</a>
+        <a class="btn btn-ghost" href="#contact" data-i18n="heroCta2">聯絡詢價</a>
+      </div>
+      <ul class="hero-points">
+        <li data-i18n="heroPoint1">30 人以下完整功能免費</li>
+        <li data-i18n="heroPoint2">Docker 快速部署，Windows / Linux 皆可</li>
+        <li data-i18n="heroPoint3">買斷授權，不綁月費</li>
+      </ul>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <!-- 介面示意：依速簽 FlowSign 實際介面（左樹狀選單／頂欄／首頁工作台）以 HTML/CSS 重現，非截圖 -->
+      <div class="app">
+        <aside class="app-side">
+          <div class="app-logo"><span data-i18n="brand">速簽 FlowSign</span><span class="app-collapse">‹</span></div>
+          <div class="ui-group-label" data-i18n="uiWorkspace">工作區</div>
+          <div class="ui-item active"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg><span data-i18n="uiHome">首頁工作台</span></div>
+          <div class="ui-item "><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4m5.6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg><span data-i18n="uiApprovals">簽核中心</span></div>
+          <div class="ui-item "><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm7 0v5h5M9 13h6M9 17h6"/></svg><span data-i18n="uiApply">表單申請</span></div>
+          <div class="ui-group-label" data-i18n="uiInfo">資訊</div>
+          <div class="ui-item "><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l7 5V5L7 10H4zm14.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM7 14v6a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-5"/></svg><span data-i18n="uiAnn">公告</span></div>
+          <div class="ui-item "><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-8m4 8H2"/></svg><span data-i18n="uiReports">查詢報表</span></div>
+          <div class="ui-group-label" data-i18n="uiSystemGroup">系統</div>
+          <div class="ui-item "><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm7.4 3a8.5 8.5 0 0 0 1-3.6l2-1.5-2-3.4-2.3 1a8.6 8.6 0 0 0-3-1.8L14.7 6h-4l-.4 2.7a8.6 8.6 0 0 0-3 1.8l-2.3-1-2 3.4 2 1.5a8.5 8.5 0 0 0 0 3.6l-2 1.5 2 3.4 2.3-1a8.6 8.6 0 0 0 3 1.8l.4 2.7h4l.4-2.7a8.6 8.6 0 0 0 3-1.8l2.3 1 2-3.4-2-1.5a8.5 8.5 0 0 0-1-3.6z"/></svg><span data-i18n="uiAdmin">管理設定</span><span class="ui-caret">▾</span></div>
+          <div class="ui-item ui-subhead"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span data-i18n="uiGeneral">基本管理</span><span class="ui-caret">▸</span></div>
+          <div class="ui-item ui-subhead"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6m-4-4l1.5-1.5a3.5 3.5 0 0 1 5 5L16 10M15 9l-1.5 1.5M8 14l-1.5 1.5a3.5 3.5 0 0 1-5-5L3 9m6 6l1.5 1.5a3.5 3.5 0 0 0 5-5L14 10"/></svg><span data-i18n="uiIntegration">串接</span><span class="ui-caret">▸</span></div>
+          <div class="ui-item ui-subhead"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5zM12 15v2"/></svg><span data-i18n="uiSecurity">登入安全</span><span class="ui-caret">▸</span></div>
+          <div class="ui-item ui-subhead"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v6H4zM4 13h16v6H4zM7 8h.01M7 16h.01"/></svg><span data-i18n="uiSystem">系統</span><span class="ui-caret">▾</span></div>
+          <div class="ui-item ui-leaf"><svg class="ui-ic sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 3v5h-5"/></svg><span data-i18n="uiVersion">版本與更新</span></div>
+          <div class="ui-item ui-leaf"><svg class="ui-ic sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v10H4zM4 11h16M8 15h4"/></svg><span data-i18n="uiLicense">授權</span></div>
+          <div class="ui-item ui-leaf"><svg class="ui-ic sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 1 9-9c0 2-1.5 3-3.5 3H15a2.5 2.5 0 0 0-2 4c.3.5 0 2-1 2zM7.5 10h.01M12 7.5h.01M16.5 10h.01"/></svg><span data-i18n="uiBrand">品牌</span></div>
+          <div class="ui-item ui-leaf"><svg class="ui-ic sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c5 0 8 1.3 8 3s-3 3-8 3-8-1.3-8-3 3-3 8-3zM4 6v12c0 1.7 3 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3 3 8 3s8-1.3 8-3"/></svg><span data-i18n="uiBackup">備份與還原</span></div>
+          <div class="ui-item ui-leaf"><svg class="ui-ic sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l5 5v13H6zM15 3v5h5M10 14l2 2 4-4"/></svg><span data-i18n="uiAudit">稽核紀錄</span></div>
+          <div class="ui-item ui-leaf"><svg class="ui-ic sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9z"/></svg><span data-i18n="uiAi">AI 截圖解析（選配）</span></div>
+          <div class="ui-item ui-subhead"><svg class="ui-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v16H5zM5 10h14M9 3v4M15 3v4M12 13v3l2 2"/></svg><span data-i18n="uiShifts">班表</span><span class="ui-caret">▸</span></div>
+        </aside>
+        <div class="app-main">
+          <div class="app-topbar">
+            <strong data-i18n="uiHome">首頁工作台</strong>
+            <span class="app-date" data-i18n="uiToday">今天</span>
+            <span class="app-license" data-i18n="mockFree">30 人免費版</span>
+            <span class="app-user"><i>A</i>Allen<span class="ui-caret">▸</span></span>
+          </div>
+          <div class="app-cards">
+            <div class="app-card"><h4 data-i18n="uiPending">待我簽核</h4><div class="app-big">3</div></div>
+            <div class="app-card"><h4 data-i18n="uiProgress">我的申請進度（進行中）</h4><div class="app-big">2</div></div>
+            <div class="app-card"><h4 data-i18n="uiUnread">未讀公告</h4><div class="app-big">1</div><h4 class="app-ann-head" data-i18n="uiLatest">最新公告</h4><p class="app-ann"><span class="app-dot"></span><span data-i18n="uiAnnTitle">公司公告</span></p></div>
+            <div class="app-card"><h4 data-i18n="uiFav">常用表單</h4><div class="app-chips"><span data-i18n="uiFav1">請假單 · 12</span><span data-i18n="uiFav2">費用報銷單 · 8</span></div></div>
+          </div>
+          <div class="app-cards app-cards-3">
+            <div class="app-card">
+              <div class="app-card-head"><h4 data-i18n="uiProxyTitle">我的代理人設定</h4><span class="app-btn primary" data-i18n="uiProxySave">儲存代理設定</span></div>
+              <p class="app-muted" data-i18n="uiProxyNone">尚未設定代理人</p>
+              <label class="app-field"><span data-i18n="uiProxyUser">代理人</span><span class="app-input">—</span></label>
+              <div class="app-field-row">
+                <label class="app-field"><span data-i18n="uiProxyFrom">代理起</span><span class="app-input">—</span></label>
+                <label class="app-field"><span data-i18n="uiProxyTo">代理迄</span><span class="app-input">—</span></label>
+              </div>
+            </div>
+            <div class="app-card">
+              <h4 data-i18n="uiPresetsTitle">我的常用簽核意見</h4>
+              <div class="app-preset"><span data-i18n="uiPreset1">同意</span><span class="app-btn" data-i18n="uiEdit">編輯</span><span class="app-btn" data-i18n="uiDelete">刪除</span></div>
+              <div class="app-preset"><span data-i18n="uiPreset2">依規定辦理</span><span class="app-btn" data-i18n="uiEdit">編輯</span><span class="app-btn" data-i18n="uiDelete">刪除</span></div>
+            </div>
+            <div class="app-card">
+              <div class="app-card-head"><h4 data-i18n="uiNotifTitle">個人通知設定</h4><span class="app-btn primary" data-i18n="uiSave">儲存</span></div>
+              <label class="app-field"><span data-i18n="uiNotifChannel">通知管道</span><span class="app-input">Email + LINE</span></label>
+              <p class="app-muted" data-i18n="uiNotifHint">待簽、退回、結案即時通知</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 Core -->
+<section id="core" class="section">
+  <div class="container">
+    <p class="eyebrow reveal" data-i18n="coreEyebrow">三大核心</p>
+    <h2 class="reveal" data-i18n="coreTitle">簽核系統真正重要的三件事</h2>
+    <p class="section-lead reveal" data-i18n="coreLead">不用寫程式，管理員就能把公司現有表單與簽核規則搬上系統。</p>
+    <div class="cards cards-3">
+      <article class="card reveal"><div class="icon">🧩</div><h3 data-i18n="core1Title">表單設計</h3><p data-i18n="core1Text">拖曳排版、多種欄位類型、明細表格與公式計算；欄位可自行輸入、由外部 API 帶入、帶入使用者資訊或設固定值。既有 Word 表單與紙本截圖也能匯入產生草稿。</p><div class="ui-snip" aria-hidden="true">
+        <div class="ui-snip-row"><span data-i18n="uiFieldLeave">假別</span><span class="app-input" data-i18n="uiFieldLeaveVal">特休</span></div>
+        <div class="ui-snip-row"><span data-i18n="uiFieldStart">開始時間</span><span class="app-input">2026/12/22 09:00</span></div>
+        <div class="ui-snip-row"><span data-i18n="uiFieldHours">請假時數</span><span class="app-input app-formula">8</span></div>
+      </div></article>
+      <article class="card reveal"><div class="icon">🔀</div><h3 data-i18n="core2Title">流程設計</h3><p data-i18n="core2Text">清單式與流程圖雙介面：會簽、條件關卡、條件分支路線、直屬主管逐層簽、部門主管、核決權限表、代理與加簽，複雜規則不用客製開發。</p><div class="ui-snip ui-flow" aria-hidden="true">
+        <div class="ui-step"><b>1</b><span data-i18n="mock1">申請人</span></div><span class="ui-arrow">→</span>
+        <div class="ui-step"><b>2</b><span data-i18n="mock2">直屬主管</span></div><span class="ui-arrow">→</span>
+        <div class="ui-step active"><b>3</b><span data-i18n="mock3">部門主管</span></div><span class="ui-arrow">→</span>
+        <div class="ui-step"><b>4</b><span data-i18n="mock4">結案</span></div>
+      </div></article>
+      <article class="card reveal"><div class="icon">🔌</div><h3 data-i18n="core3Title">外部串接</h3><p data-i18n="core3Text">外部系統可透過 API 起單，結案、退回、作廢自動回呼；組織人員可推送或排程同步，欄位對應可設定並預覽測試。</p><div class="ui-snip" aria-hidden="true">
+        <div class="ui-snip-row"><span data-i18n="uiApiKeys">API 金鑰</span><span class="ui-badge" data-i18n="uiEnabled">啟用中</span></div>
+        <div class="ui-snip-row"><span data-i18n="uiConnLogs">串接日誌</span><span class="ui-badge" data-i18n="uiSuccess">成功</span></div>
+        <div class="ui-snip-row"><span data-i18n="uiOrgSync">組織同步</span><span class="ui-badge" data-i18n="uiScheduled">排程拉取</span></div>
+      </div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 3 Features -->
+<section id="features" class="section alt">
+  <div class="container">
+    <p class="eyebrow reveal" data-i18n="featEyebrow">功能總覽</p>
+    <h2 class="reveal" data-i18n="featTitle">日常簽核需要的，都在裡面</h2>
+    <div class="cards cards-4">
+      <article class="card small reveal"><div class="icon">📣</div><h3 data-i18n="feat1Title">公告</h3><p data-i18n="feat1Text">分類、置頂、發布範圍、排程發布、附件與已讀確認，可設定公告是否需要簽核。</p></article>
+      <article class="card small reveal"><div class="icon">🗓️</div><h3 data-i18n="feat2Title">班表卡控</h3><p data-i18n="feat2Text">班別、公司行事曆與排班，作為請假與加班時間計算與卡控依據。</p></article>
+      <article class="card small reveal"><div class="icon">🔔</div><h3 data-i18n="feat3Title">Email + LINE 通知</h3><p data-i18n="feat3Text">待簽、退回、結案、催簽即時通知，支援勿擾時段與每日彙總。</p></article>
+      <article class="card small reveal"><div class="icon">📊</div><h3 data-i18n="feat4Title">查詢報表</h3><p data-i18n="feat4Text">跨單查詢、全文搜尋、Excel / CSV 匯出、統計圖表與流程瓶頸報表。</p></article>
+      <article class="card small reveal"><div class="icon">📄</div><h3 data-i18n="feat5Title">Word / 截圖匯入</h3><p data-i18n="feat5Text">上傳 Word 表單或紙本截圖，自動產生表單草稿，再微調即可發布。</p></article>
+      <article class="card small reveal"><div class="icon">👥</div><h3 data-i18n="feat6Title">組織同步</h3><p data-i18n="feat6Text">部門、人員、兼任與主管關係可由外部系統推送或排程拉取同步。</p></article>
+      <article class="card small reveal"><div class="icon">🧾</div><h3 data-i18n="feat7Title">批次請假</h3><p data-i18n="feat7Text">領班一張單填多位同仁、不同假別與時間，整批一起簽核。</p></article>
+      <article class="card small reveal"><div class="icon">🤝</div><h3 data-i18n="feat8Title">代理與轉交</h3><p data-i18n="feat8Text">請假代理、加簽、轉交、退回與催簽，簽核不因人不在而卡住。</p></article>
+    </div>
+    <p class="note reveal" data-i18n="featNote">介面支援繁體中文、简体中文、English、日本語四種語言，手機以 PWA 網頁使用，不必安裝 App。</p>
+  </div>
+</section>
+
+<!-- 4 Why -->
+<section id="why" class="section">
+  <div class="container">
+    <p class="eyebrow reveal" data-i18n="whyEyebrow">為什麼自建</p>
+    <h2 class="reveal" data-i18n="whyTitle">系統裝在自己家，主導權在自己手上</h2>
+    <div class="cards cards-3">
+      <article class="card reveal"><div class="icon">🏠</div><h3 data-i18n="why1Title">資料不出公司</h3><p data-i18n="why1Text">單據、附件與人員資料都在公司主機，備份與權限自己掌控，適合重視資安與稽核的企業。</p></article>
+      <article class="card reveal"><div class="icon">💳</div><h3 data-i18n="why2Title">買斷不綁月費</h3><p data-i18n="why2Text">授權買斷、永久有效，不用每年為同一套系統重複付訂閱費，人數成長也不被月費追著跑。</p></article>
+      <article class="card reveal"><div class="icon">🐳</div><h3 data-i18n="why3Title">Docker 快速部署</h3><p data-i18n="why3Text">離線安裝包含映像與安裝手冊，載入映像、設定環境、啟動即可使用，不需要原始碼也不必連外下載。</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 5 Deploy & license -->
+<section id="deploy" class="section alt">
+  <div class="container">
+    <p class="eyebrow reveal" data-i18n="deployEyebrow">部署與授權</p>
+    <h2 class="reveal" data-i18n="deployTitle">先免費跑起來，再決定要不要買</h2>
+    <div class="cards cards-3">
+      <article class="card price reveal"><h3 data-i18n="plan1Title">30 人免費版</h3><p class="price-tag" data-i18n="plan1Price">免費</p><p data-i18n="plan1Text">啟用帳號 30 人（含）以下完整功能，不需授權碼，先導入、先驗證。</p></article>
+      <article class="card price featured reveal"><span class="badge" data-i18n="planBadge">買斷授權</span><h3 data-i18n="plan2Title">授權碼版</h3><p class="price-tag" data-i18n="planPriceAsk">請洽詢</p><p data-i18n="plan2Text">依人數發行授權碼，綁公司名稱與統一編號，永久有效；只計算啟用中帳號。</p></article>
+      <article class="card price reveal"><h3 data-i18n="plan3Title">無限人數版</h3><p class="price-tag" data-i18n="planPriceAsk2">請洽詢</p><p data-i18n="plan3Text">不限制帳號人數，同樣綁公司名稱與統一編號，適合持續成長的企業。</p></article>
+    </div>
+    <ul class="check-list reveal">
+      <li data-i18n="deployPoint1">支援 Windows 與 Linux 主機，Docker Compose 部署</li>
+      <li data-i18n="deployPoint2">附四語使用手冊與 Windows / Linux 安裝手冊</li>
+      <li data-i18n="deployPoint3">加密備份與還原、稽核紀錄、品牌 Logo 客製</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6 FAQ -->
+<section id="faq" class="section">
+  <div class="container narrow">
+    <p class="eyebrow reveal" data-i18n="faqEyebrow">常見問題</p>
+    <h2 class="reveal" data-i18n="faqTitle">導入前常被問的幾件事</h2>
+    <div class="faq reveal">
+      <details><summary data-i18n="faq1Q">30 人免費版功能有打折嗎？</summary><p data-i18n="faq1A">沒有。30 人（含）以下使用完整功能，超過才需要授權碼。</p></details>
+      <details><summary data-i18n="faq2Q">授權人數怎麼計算？</summary><p data-i18n="faq2A">只計算啟用中帳號，停用或離職帳號不佔名額。</p></details>
+      <details><summary data-i18n="faq3Q">一定要連網才能安裝嗎？</summary><p data-i18n="faq3A">不用。離線安裝包包含所需映像，內網主機也能部署。</p></details>
+      <details><summary data-i18n="faq4Q">可以跟現有 HR 或 ERP 串接嗎？</summary><p data-i18n="faq4A">可以。提供外部起單 API、結案回呼與組織同步，欄位對應可設定。</p></details>
+      <details><summary data-i18n="faq5Q">手機可以使用嗎？</summary><p data-i18n="faq5A">可以。手機以 PWA 網頁使用，可加到主畫面，不必安裝原生 App。</p></details>
+      <details><summary data-i18n="faq6Q">價格是多少？</summary><p data-i18n="faq6A">依授權人數報價，請填寫下方表單聯絡洽詢。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 7 Contact -->
+<section id="contact" class="section alt">
+  <div class="container narrow">
+    <p class="eyebrow reveal" data-i18n="contactEyebrow">聯絡詢價</p>
+    <h2 class="reveal" data-i18n="contactTitle">告訴我們貴公司的需求</h2>
+    <p class="section-lead reveal" data-i18n="contactLead">填寫後送出，我們會盡快回覆。</p>
+    <form id="contactForm" class="contact-form reveal" novalidate>
+      <div class="form-grid">
+        <label><span data-i18n="formCompany">公司名稱 *</span><input name="company" required data-i18n-placeholder="formCompanyPh" placeholder="例：某某股份有限公司"></label>
+        <label><span data-i18n="formName">聯絡人 *</span><input name="name" required data-i18n-placeholder="formNamePh" placeholder="您的姓名"></label>
+        <label><span data-i18n="formEmail">Email *</span><input name="email" type="email" required placeholder="you@company.com"></label>
+        <label><span data-i18n="formPhone">電話</span><input name="phone" type="tel" data-i18n-placeholder="formPhonePh" placeholder="選填"></label>
+        <label><span data-i18n="formSize">預估使用人數</span>
+          <select name="size">
+            <option value="30" data-i18n="size1">30 人以下（免費版）</option>
+            <option value="50" data-i18n="size2">31～50 人</option>
+            <option value="100" data-i18n="size3">51～100 人</option>
+            <option value="200" data-i18n="size4">101～200 人</option>
+            <option value="unlimited" data-i18n="size5">200 人以上 / 無限版</option>
+          </select>
+        </label>
+        <label><span data-i18n="formTopic">詢問主題</span>
+          <select name="topic">
+            <option value="quote" data-i18n="topic1">授權報價</option>
+            <option value="demo" data-i18n="topic2">Demo 試用</option>
+            <option value="deploy" data-i18n="topic3">部署諮詢</option>
+            <option value="other" data-i18n="topic4">其他</option>
+          </select>
+        </label>
+      </div>
+      <label class="full"><span data-i18n="formMessage">需求說明</span><textarea name="message" rows="5" data-i18n-placeholder="formMessagePh" placeholder="想簽核的表單、現有系統、預計導入時間…"></textarea></label>
+      <p class="form-error" id="formError" role="alert" hidden></p>
+      <button class="btn btn-primary" type="submit" data-i18n="formSubmit">送出詢價</button>
+      <p class="note" data-i18n="formNote">詢價內容將寄送至我們的信箱並保留紀錄。</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong data-i18n="brand2">速簽 FlowSign</strong><p data-i18n="footerText">為 50～200 人企業打造的自建電子簽核。</p></div>
+    <nav>
+      <a href="#core" data-i18n="navCore2">核心功能</a>
+      <a href="#deploy" data-i18n="navDeploy2">部署與授權</a>
+      <a href="#faq" data-i18n="navFaq2">常見問題</a>
+      <a href="#contact" data-i18n="navContact2">聯絡詢價</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom"><span data-i18n="copyright">© 2026 速簽 FlowSign. All rights reserved.</span></div>
+</footer>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
