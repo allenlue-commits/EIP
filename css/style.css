@@ -34,7 +34,8 @@ h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.18;margin:.35em 0}h2{font-si
 .app{display:grid;grid-template-columns:148px 1fr;background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;font-size:11px;line-height:1.45;text-align:left}
 .app-side{background:#fff;border-right:1px solid var(--line);padding:12px 8px;display:flex;flex-direction:column;gap:2px}
 .app-logo{display:flex;align-items:center;gap:6px;font-weight:800;font-size:12.5px;color:#1d9bd1;padding:0 6px 10px;white-space:nowrap}
-.app-logo span:first-child{flex:1;overflow:hidden;text-overflow:ellipsis}
+.app-logo-mark{width:20px;height:20px;flex:none}
+.app-logo span[data-i18n]{flex:1;overflow:hidden;text-overflow:ellipsis}
 .app-collapse{color:var(--muted);font-weight:400}
 .ui-group-label{font-size:8.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:8px 8px 2px;white-space:nowrap}
 .ui-item{display:flex;align-items:center;gap:6px;height:24px;padding:0 8px;border-radius:6px;color:var(--ink);white-space:nowrap;overflow:hidden}
@@ -120,6 +121,8 @@ h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.18;margin:.35em 0}h2{font-si
 .site-footer{background:#0f172a;color:#c7d4ea;padding:52px 0 26px}
 .footer-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 .site-footer strong{color:#fff;font-size:1.1rem}
+.footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.footer-mark{width:36px;height:36px;flex:none}
 .site-footer nav{display:flex;gap:22px;flex-wrap:wrap}.site-footer a{color:#c7d4ea;text-decoration:none}.site-footer a:hover{color:#fff}
 .footer-bottom{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.9rem}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#0f172a;color:#fff;padding:.8em 1.4em;border-radius:999px;box-shadow:var(--shadow);z-index:99;font-weight:600}
