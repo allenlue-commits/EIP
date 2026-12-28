@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allenlue-commits.github.io/EIP/sitemap.xml

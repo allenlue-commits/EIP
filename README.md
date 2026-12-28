@@ -59,3 +59,22 @@ node scripts/check-i18n.mjs
 ## 部署
 
 把整個目錄內容放到靜態主機即可（GitHub Pages：倉庫 Settings → Pages → 選 main 分支根目錄）。
+
+## SEO
+
+- `sitemap.xml`（倉庫根目錄）：目前只有首頁一個 URL
+  `https://allenlue-commits.github.io/EIP/`（四語為同頁 JS 切換，
+  沒有獨立語言 URL，故未列語言版本，也未加 hreflang）。
+- `robots.txt`（倉庫根目錄）：允許全部爬取，並指向 sitemap 絕對網址。
+- `index.html` head 內有 canonical、Open Graph（含 og:locale 四語）、
+  Twitter 卡片、theme-color，以及 JSON-LD 結構化資料
+  （SoftwareApplication＋FAQPage，FAQ 為站上繁中問答原文）。
+- 搜尋引擎登錄時提交的 sitemap 網址：
+  `https://allenlue-commits.github.io/EIP/sitemap.xml`
+  （Google Search Console／Bing Webmaster Tools 皆填此網址）。
+- 搬到 `flowsign.inascity.com` 時，以下四處的網域要一起改，
+  改完重新提交 sitemap：
+  1. `index.html` 的 canonical
+  2. `index.html` 的 og:url／og:image／twitter:image 與 JSON-LD 的 url／image
+  3. `sitemap.xml` 的 loc（並更新 lastmod）
+  4. `robots.txt` 的 Sitemap 網址
