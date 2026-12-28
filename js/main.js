@@ -12,11 +12,9 @@ const FORM_ENDPOINT = "https://formspree.io/f/mkjbqppg";
   "use strict";
   var LANGS = ["zh-Hant", "zh-Hans", "en", "ja"];
   var HTML_LANG = { "zh-Hant": "zh-Hant", "zh-Hans": "zh-Hans", "en": "en", "ja": "ja" };
-  var current = "zh-Hant";
-  try {
-    var saved = localStorage.getItem("flowsign-site-lang");
-    if (saved && LANGS.indexOf(saved) >= 0) current = saved;
-  } catch (e) { /* localStorage 不可用時用預設繁中 */ }
+  /* 靜態語言頁：語言由頁面本身決定（window.PAGE_LANG），選單改跳到對應語言頁 */
+  var PAGE_DIRS = { "zh-Hant": "", "zh-Hans": "zh-Hans/", "en": "en/", "ja": "ja/" };
+  var current = LANGS.indexOf(window.PAGE_LANG) >= 0 ? window.PAGE_LANG : "zh-Hant";
 
   function dict() { return window.I18N[current] || window.I18N["zh-Hant"]; }
   function t(key) { return dict()[key] || window.I18N["zh-Hant"][key] || key; }
@@ -55,7 +53,11 @@ const FORM_ENDPOINT = "https://formspree.io/f/mkjbqppg";
     applyLang(current);
 
     var sel = document.getElementById("langSelect");
-    if (sel) sel.addEventListener("change", function () { applyLang(sel.value); });
+    if (sel) sel.addEventListener("change", function () {
+      try { localStorage.setItem("flowsign-site-lang", sel.value); } catch (e) {}
+      var root = current === "zh-Hant" ? "" : "../";
+      location.href = root + PAGE_DIRS[sel.value];
+    });
 
     /* Demo 按鈕：DEMO_URL 設定後自動連過去，未設定顯示即將推出 */
     document.querySelectorAll(".demo-link").forEach(function (a) {

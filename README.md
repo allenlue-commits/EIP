@@ -6,12 +6,15 @@
 ## 結構
 
 ```
-index.html          單頁式頁面（主視覺 / 核心功能 / 功能總覽 / 為什麼自建 /
-                    部署與授權 / 常見問題 / 聯絡詢價）
+index.html          繁中頁（根目錄；同時是四語產生器的母版）
+zh-Hans/index.html  简体中文頁（產生器產出，勿手改）
+en/index.html       English 頁（產生器產出，勿手改）
+ja/index.html       日本語頁（產生器產出，勿手改）
 css/style.css       樣式（響應式 RWD、捲動進場動畫、hover 效果）
 js/i18n.js          四語字典（繁體中文 / 简体中文 / English / 日本語）
-js/main.js          語言切換（記住選擇、預設繁中）、Demo 按鈕、表單送出、動畫
-scripts/check-i18n.mjs  四語字典鍵齊全檢查
+js/main.js          語言選單（跳到對應語言頁）、Demo 按鈕、表單送出、動畫
+scripts/check-i18n.mjs        四語字典鍵齊全檢查
+scripts/generate-lang-pages.mjs  由母版＋字典產生四語頁與 sitemap.xml
 ```
 
 ## 介面示意
@@ -48,13 +51,24 @@ const FORM_ENDPOINT = "https://formspree.io/f/xxxx";
 
 ## 改文案 / 新增語言文字
 
-文案都在 `js/i18n.js`，每個鍵四語都要有。改完跑檢查：
+文案都在 `js/i18n.js`，每個鍵四語都要有。改完跑檢查再重新產生四語頁：
 
 ```bash
 node scripts/check-i18n.mjs
+node scripts/generate-lang-pages.mjs
 ```
 
 檢查會驗證四語鍵集合完全相同、無空值，且 `index.html` 用到的鍵都存在。
+產生器由根目錄 `index.html`（繁中母版）＋字典產出 `zh-Hans/`、`en/`、`ja/`
+三頁與 `sitemap.xml`，每頁各自有該語言的 title、description、canonical、
+og:locale 與 FAQ 結構化資料，四頁 hreflang 互指；可重跑，不會重複插入。
+版面結構要改時改母版 `index.html`，再跑產生器，不要手改三個語言頁。
+四語網址：
+
+- 繁體中文 `https://allenlue-commits.github.io/EIP/`
+- 简体中文 `https://allenlue-commits.github.io/EIP/zh-Hans/`
+- English `https://allenlue-commits.github.io/EIP/en/`
+- 日本語 `https://allenlue-commits.github.io/EIP/ja/`
 
 ## 部署
 
@@ -62,19 +76,17 @@ node scripts/check-i18n.mjs
 
 ## SEO
 
-- `sitemap.xml`（倉庫根目錄）：目前只有首頁一個 URL
-  `https://allenlue-commits.github.io/EIP/`（四語為同頁 JS 切換，
-  沒有獨立語言 URL，故未列語言版本，也未加 hreflang）。
+- `sitemap.xml`（倉庫根目錄）：四語四個 URL（根目錄繁中＋`zh-Hans/`、
+  `en/`、`ja/`），每筆含 hreflang 互指；由產生器產出。
 - `robots.txt`（倉庫根目錄）：允許全部爬取，並指向 sitemap 絕對網址。
-- `index.html` head 內有 canonical、Open Graph（含 og:locale 四語）、
-  Twitter 卡片、theme-color，以及 JSON-LD 結構化資料
-  （SoftwareApplication＋FAQPage，FAQ 為站上繁中問答原文）。
+- 每頁 head 內有該語言的 canonical、hreflang 互指、Open Graph
+  （og:locale 對應語言）、Twitter 卡片、theme-color，以及 JSON-LD
+  結構化資料（SoftwareApplication＋FAQPage，FAQ 為該語言問答原文）。
 - 搜尋引擎登錄時提交的 sitemap 網址：
   `https://allenlue-commits.github.io/EIP/sitemap.xml`
   （Google Search Console／Bing Webmaster Tools 皆填此網址）。
-- 搬到 `flowsign.inascity.com` 時，以下四處的網域要一起改，
-  改完重新提交 sitemap：
-  1. `index.html` 的 canonical
-  2. `index.html` 的 og:url／og:image／twitter:image 與 JSON-LD 的 url／image
-  3. `sitemap.xml` 的 loc（並更新 lastmod）
-  4. `robots.txt` 的 Sitemap 網址
+- 搬到 `flowsign.inascity.com` 時，以下網域要一起改，改完重新提交 sitemap：
+  1. `scripts/generate-lang-pages.mjs` 的 `BASE` 常數（canonical、hreflang、
+     og:url、JSON-LD url 與 sitemap 都由此產生，改完跑產生器）
+  2. `index.html` 母版的 og:image／twitter:image（產生器不改這兩個）
+  3. `robots.txt` 的 Sitemap 網址
